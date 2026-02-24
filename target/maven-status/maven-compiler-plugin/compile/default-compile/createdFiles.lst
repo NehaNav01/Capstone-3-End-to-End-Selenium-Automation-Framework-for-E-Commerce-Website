@@ -1,0 +1,6 @@
+pages\CheckoutPage.class
+utils\ConfigReader.class
+pages\ProductPage.class
+utils\WebDriverFactory.class
+pages\LoginPage.class
+pages\CartPage.class
